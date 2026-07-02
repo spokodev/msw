@@ -19,4 +19,5 @@ it('removes both query parameters and hashes from a URL string', () => {
 it('preserves optional path parameters', () => {
   expect(cleanUrl('/user/:id?')).toEqual('/user/:id?')
   expect(cleanUrl('/user/:id?/:messageId?')).toEqual('/user/:id?/:messageId?')
+  expect(cleanUrl('/user/:id?/profile')).toEqual('/user/:id?/profile')
 })
